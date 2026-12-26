@@ -1,0 +1,61 @@
+{
+ "kind": "pkg",
+ "describe": "fpkg example (UP0000-PPSA00000_00-PS5KITFIXTURE000)",
+ "title_id": "PPSA00000",
+ "content_id": "UP0000-PPSA00000_00-PS5KITFIXTURE000",
+ "additional_content": false,
+ "title_name": "Example Game",
+ "title_names": {
+  "en-US": "Example Game"
+ },
+ "version": "01.000.000",
+ "firmware": "13.60",
+ "sdk": "13.00",
+ "backport": [],
+ "emulators": [],
+ "backport_blocked": null,
+ "backport_firmware": null,
+ "dlcs": [],
+ "forge_version": null,
+ "cover": "",
+ "param_json": {},
+ "files": [
+  {
+   "path": "example/main.elf",
+   "size": 1024
+  },
+  {
+   "path": "example/data.bin",
+   "size": 2048
+  }
+ ],
+ "empty_dirs": [],
+ "total_bytes": 1073741824,
+ "file_bytes": 3072,
+ "details": [
+  "synthetic fixture for ps5kit tests"
+ ],
+ "findings": [],
+ "lz4": {
+  "imports_ampr": false,
+  "packed": null,
+  "manifest_error": null,
+  "runtime": "none",
+  "shipped_runtime_version": "0.0.0.0",
+  "runtime_version": null,
+  "runtime_action": "none",
+  "keep_runtime_action": "none",
+  "unpack_runtime_action": null,
+  "pack_runtime_action": "none",
+  "pkg_runtime_action": "none",
+  "index": "none",
+  "keep_index": "none"
+ },
+ "zstd_packed": false,
+ "archive": null,
+ "interrupted_edit": false,
+ "patch": false,
+ "ps4_kind": null,
+ "entitlement_key": null,
+ "unsigned": []
+}

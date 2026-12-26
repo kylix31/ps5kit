@@ -1,0 +1,17 @@
+{
+ "kind": "pkg",
+ "title_name": "Example Game",
+ "title_id": "PPSA00000",
+ "content_id": "UP0000-PPSA00000_00-PS5KITFIXTURE000",
+ "version": "01.000.000",
+ "firmware": "13.60",
+ "backport": [],
+ "emulators": [],
+ "findings": [],
+ "total_bytes": 1073741824,
+ "ps4_kind": null,
+ "cover": "Y292ZXI=",
+ "param_json": {
+  "titleId": "PPSA00000"
+ }
+}

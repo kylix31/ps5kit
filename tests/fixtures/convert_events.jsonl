@@ -1,0 +1,9 @@
+{"kind":"stages","job":1,"stages":["scan","preflight","check","plan","compress","write","verify","finalize"]}
+{"kind":"progress","job":1,"stage":"scan","done":0,"total":0,"stage_done":0,"stage_total":0,"bytes_per_s":null,"stage_started_ms":1767225600000}
+{"kind":"log","job":1,"line":"source: folder /example/PPSA00000-app0 (12 files, 0 empty dirs)"}
+{"kind":"log","job":1,"line":"fpkg: compressing the image"}
+{"kind":"progress","job":1,"stage":"compress","done":245000000,"total":1000000000,"stage_done":240000000,"stage_total":960000000,"bytes_per_s":100000000,"stage_started_ms":1767225601000}
+{"kind":"progress","job":1,"stage":"compress","done":725000000,"total":1000000000,"stage_done":720000000,"stage_total":960000000,"bytes_per_s":100000000,"stage_started_ms":1767225601000}
+{"kind":"progress","job":1,"stage":"write","done":1465000000,"total":1500000000,"stage_done":500000000,"stage_total":500000000,"bytes_per_s":null,"stage_started_ms":1767225610000}
+{"kind":"progress","job":1,"stage":"verify","done":1550000000,"total":1550000000,"stage_done":50000000,"stage_total":50000000,"bytes_per_s":200000000,"stage_started_ms":1767225612000}
+{"kind":"done","job":1,"result":{"Ok":{"output":"/example/example.pkg","bytes":500000000,"files":12,"checks":["fpkg verify: cnt package digest","manifest: 12 files, same paths as the source","published /example/example.pkg"],"verify":{"mode":"fast","checked_bytes":50000000,"total_bytes":960000000,"samples":10,"seed":1},"source_bytes":960000000,"started_at_ms":1767225600000,"ended_at_ms":1767225613000,"dump_check":null,"compare":null,"metadata":null}}}
